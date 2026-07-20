@@ -1,0 +1,119 @@
+.fees-card{
+    border: none !important;
+    border-radius: 16px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.08) !important;
+    height: 140px;
+}
+
+.fees-card .card-body{
+    height:100%;
+    display:flex;
+    align-items:center;
+    padding:25px;
+}
+
+.fees-icon-box{
+    width:70px;
+    height:70px;
+    border-radius:18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-right:18px;
+    flex-shrink:0;
+}
+
+.fees-icon{
+    font-size:34px;
+}
+
+/* Icon Box Colors */
+
+.total-box{
+    background:#EEF3FF;
+}
+.total-icon{
+    color:#2444a2;
+}
+
+.paid-box{
+    background:#EAFBF3;
+}
+.paid-icon{
+    color:#22C55E;
+}
+
+.pending-box{
+    background:#FFF5E6;
+}
+.pending-icon{
+    color:#F59E0B;
+}
+
+.due-box{
+    background:#FFECEF;
+}
+.due-icon{
+    color:#E11D48;
+}
+
+/* Amount Colors */
+
+.amount{
+    font-size:34px;
+    font-weight:700;
+    margin-bottom:3px;
+}
+
+.total-text{
+    color:#2563EB;
+}
+
+.paid-text{
+    color:#16A34A;
+}
+
+.pending-text{
+    color:#F59E0B;
+}
+
+.due-text{
+    color:#E11D48;
+}
+
+.fees-card h4{
+    font-weight:700;
+    margin-bottom:5px;
+    margin-left: 20px;
+
+}
+
+.fees-card small{
+    color:#6c757d;
+    font-size:14px;
+}
+.form-control,
+.form-select{
+    height:48px;
+    border-radius:10px;
+    box-shadow:none !important;
+}
+
+.input-group-text{
+    background:#fff;
+    border-radius:10px 0 0 10px;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:#2c2098;
+    box-shadow:none !important;
+}
+
+#btn-card{
+    position: relative;
+}
+
+#btn{
+    background-color: red;
+}

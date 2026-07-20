@@ -1,0 +1,130 @@
+body {
+  background-color: #f5f7fb;
+}
+
+/* ---------- Page Title ---------- */
+
+.profile-title {
+  font-size: 34px;
+  font-weight: bold;
+  color: #2c2098;
+  margin-bottom: 25px;
+}
+
+/* ---------- Cards ---------- */
+
+.profile-card {
+  border: none !important;
+  border-radius: 15px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ---------- Profile Image ---------- */
+
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+}
+
+/* ---------- Buttons ---------- */
+
+.class-btn {
+  border-radius: 20px;
+  padding: 6px 18px;
+}
+
+.edit-btn {
+  width: 180px;
+  border-radius: 8px;
+  
+}
+
+/* ---------- Section Heading ---------- */
+
+.section-title {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: #2c2098;
+  margin-bottom: 20px;
+}
+
+/* ---------- List ---------- */
+
+.list-group-item {
+  border: none !important;
+  padding: 14px 0;
+  display: flex;
+  align-items: center;
+  background: transparent !important;
+}
+
+.list-group-item strong {
+  margin-right: 5px;
+}
+
+/* ---------- Icon Box ---------- */
+
+.icon-box {
+  width: 45px;
+  height: 45px;
+  background-color: #eef3ff;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+  flex-shrink: 0;
+}
+
+.icon {
+  color: #2c2098;
+  font-size: 20px;
+}
+
+/* ---------- Heading Icon ---------- */
+
+.section-title .icon-box {
+  width: 40px;
+  height: 40px;
+  margin-right: 12px;
+}
+
+.section-title .icon {
+  font-size: 18px;
+}
+
+/* .personal-heading-box{
+    background:#eef3ff!important;
+} */
+
+.parent-heading-box{
+    background:#ead1ea !important;
+}
+
+.academic-heading-box{
+    background:#d3e8d5!important;
+}
+
+.personal-heading-icon{
+    color:#2a18cf !important;
+}
+
+.parent-heading-icon{
+    color: #800080 !important;
+}
+
+.academic-heading-icon{
+    color:#1b5b20 !important;
+}
+
+.profile-title{
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c2098 ;   
+    margin-bottom: 25px;
+}
